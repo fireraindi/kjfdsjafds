@@ -1,0 +1,17 @@
+export const portfolioItems = [
+  { id:1, category:'pidana', title:'Pembelaan Kasus Penggelapan Dana', year:2023, description:'Membuktikan ketidakbersalahan klien dalam kasus penggelapan Rp 2,5M.', status:'Menang' },
+  { id:2, category:'pidana', title:'Kasus Penipuan Investasi Bodong', year:2022, description:'Mendampingi korban penipuan, berhasil mendapatkan ganti rugi penuh.', status:'Selesai' },
+  { id:3, category:'pidana', title:'Perkara KDRT', year:2024, description:'Perlindungan hukum hingga putusan pengadilan.', status:'Menang' },
+  { id:4, category:'perdata', title:'Sengketa Tanah 5 Ha', year:2023, description:'Penyelesaian sengketa kepemilikan tanah antara dua keluarga.', status:'Menang' },
+  { id:5, category:'perdata', title:'Gugatan Wanprestasi Kontrak', year:2022, description:'Memenangkan gugatan dan mendapat ganti kerugian klien.', status:'Menang' },
+  { id:6, category:'perdata', title:'Kasus Perceraian & Hak Asuh', year:2024, description:'Pendampingan proses perceraian dan hak asuh anak.', status:'Selesai' },
+  { id:7, category:'tun', title:'Gugatan IMB Ilegal', year:2023, description:'Berhasil membatalkan IMB yang tidak prosedural.', status:'Menang' },
+  { id:8, category:'tun', title:'SK Pemberhentian PNS', year:2022, description:'Membatalkan SK pemberhentian yang tidak berdasar hukum.', status:'Menang' },
+  { id:9, category:'tun', title:'Sengketa Sertifikat Tanah Ganda', year:2021, description:'Penyelesaian sengketa administrasi di BPN.', status:'Selesai' },
+  { id:10, category:'pajak', title:'Keberatan PPh Badan', year:2023, description:'Pengurangan kewajiban pajak klien melalui keberatan resmi.', status:'Menang' },
+  { id:11, category:'pajak', title:'Sengketa PPN Rp 1,8M', year:2022, description:'Memenangkan sengketa PPN di Pengadilan Pajak.', status:'Menang' },
+  { id:12, category:'pajak', title:'Pendampingan Pemeriksaan Pajak', year:2024, description:'Minimalisasi koreksi fiskal dalam pemeriksaan perusahaan.', status:'Selesai' },
+  { id:13, category:'akta', title:'Pendirian PT Startup Teknologi', year:2024, description:'Akta pendirian PT + legalitas lengkap untuk startup.', status:'Selesai' },
+  { id:14, category:'akta', title:'Perubahan Anggaran Dasar', year:2023, description:'Perubahan AD/ART sesuai regulasi terbaru.', status:'Selesai' },
+  { id:15, category:'akta', title:'Pembuatan Akta CV & NIB', year:2022, description:'Pengurusan akta CV, NPWP, NIB, perizinan terintegrasi.', status:'Selesai' },
+];

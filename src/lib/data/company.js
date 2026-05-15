@@ -1,0 +1,27 @@
+export const company = {
+  name: 'Pratama & Associates Law Firm',
+  motto: 'Keadilan Adalah Komitmen Kami',
+  owner: 'H. Budi Pratama, S.H., M.H.',
+  ownerTitle: 'Founding Partner',
+  ownerPhoto: 'https://picsum.photos/seed/owner/400/400',
+  founded: 2010,
+  history: 'Pratama & Associates didirikan pada 2010 oleh H. Budi Pratama, S.H., M.H. dari kepedulian terhadap minimnya akses masyarakat pada layanan hukum berkualitas. Selama lebih dari satu dekade, kami menangani 500+ kasus di berbagai bidang hukum.',
+  vision: 'Menjadi kantor hukum terdepan di Indonesia yang berintegritas, profesional, dan memberikan keadilan bagi semua lapisan masyarakat.',
+  missions: [
+    'Memberikan layanan hukum berkualitas tinggi dengan harga terjangkau',
+    'Mengedepankan integritas dan etika profesi dalam setiap kasus',
+    'Meningkatkan kesadaran hukum masyarakat melalui edukasi',
+    'Membangun kepercayaan melalui transparansi dan komunikasi baik',
+  ],
+  stats: [
+    { value: '500+', label: 'Kasus Ditangani' },
+    { value: '14', label: 'Tahun Pengalaman' },
+    { value: '20+', label: 'Tim Profesional' },
+    { value: '98%', label: 'Klien Puas' },
+  ],
+  address: 'Jl. Sudirman No. 45, Lantai 8, Jakarta Pusat 10220',
+  phone: '+62 21 5555-1234',
+  whatsapp: '6281234567890',
+  email: 'info@pratama-lawfirm.co.id',
+  hours: 'Senin – Jumat, 08.00 – 17.00 WIB',
+};
